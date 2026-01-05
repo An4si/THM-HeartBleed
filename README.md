@@ -1,7 +1,7 @@
 # THM-HeartBleed
 Explotación de Heartbleed (CVE-2014-0160)
 
-## **Introducción y Resumen:
+## **Introducción y Resumen:**
 En este laboratorio, exploramos una de las vulnerabilidades más críticas y mediáticas en la historia de la seguridad informática: Heartbleed. Este fallo, identificado como ```CVE-2014-0160```, no reside en el diseño del protocolo SSL/TLS, sino en una implementación defectuosa de la librería OpenSSL (versiones 1.0.1 a 1.0.1f).
 
 El objetivo de este reto es demostrar cómo un atacante puede realizar un ```Buffer Over-read``` para extraer información sensible de la memoria RAM de un servidor web activo, comprometiendo datos privados sin dejar rastro en los logs de acceso tradicionales.
